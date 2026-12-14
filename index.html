@@ -66,9 +66,17 @@ section.block{padding:54px 0 10px}
 .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .card{position:relative;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,border-color .3s,box-shadow .3s;opacity:0;transform:translateY(24px)}
 .card.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-6px);border-color:rgba(255,194,26,.55);box-shadow:0 18px 40px rgba(0,0,0,.5)}
-.card.feat{background:linear-gradient(170deg,#2a2006 0%,var(--s1) 55%);border-color:rgba(255,194,26,.6)}
-.badge{position:absolute;top:-12px;left:24px;background:var(--y);color:var(--yi);font-size:11px;font-weight:800;letter-spacing:1px;padding:4px 12px;border-radius:999px}
+.card{isolation:isolate;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px circle at var(--mx,50%) var(--my,0%),rgba(255,194,26,.28),transparent 45%),linear-gradient(165deg,rgba(255,194,26,.22),rgba(255,194,26,.04) 60%);opacity:0;transition:opacity .35s}
+.card:hover,.card.sel{transform:translateY(-8px) scale(1.015);border-color:var(--y);box-shadow:0 0 0 1px var(--y),0 20px 50px rgba(255,194,26,.25)}
+.card:hover:before,.card.sel:before{opacity:1}
+.card:hover h3,.card.sel h3,.card:hover .price,.card.sel .price{color:var(--y2)}
+.card h3,.card .price{transition:color .3s}
+.card:hover li:before,.card.sel li:before{background-color:var(--y);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%231F1400' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")}
+.card:hover .btn.line,.card.sel .btn.line{background:var(--y);color:var(--yi);border-color:var(--y)}
+.card .badge{z-index:2}
+.card.feat{padding-top:40px;background:linear-gradient(170deg,#2a2006 0%,var(--s1) 55%);border-color:rgba(255,194,26,.6)}
+.badge{position:absolute;top:14px;right:16px;background:var(--y);color:var(--yi);font-size:11px;font-weight:800;letter-spacing:1px;padding:4px 12px;border-radius:999px}
 .card h3{font-size:22px;font-weight:800;line-height:1.2}
 .card h3 span{display:block;font-size:15px;font-weight:600;color:var(--y);margin-top:2px}
 .desc{font-size:14px;color:var(--mut)}
@@ -246,6 +254,10 @@ document.querySelectorAll('section.block').forEach(s=>spy.observe(s));
 const sticky=document.getElementById('sticky');
 new IntersectionObserver(([e])=>sticky.classList.toggle('show',!e.isIntersecting)).observe(document.querySelector('.hero'));
 document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');});
+  c.addEventListener('click',e=>{if(e.target.closest('a'))return;const on=!c.classList.contains('sel');document.querySelectorAll('.card.sel').forEach(x=>x.classList.remove('sel'));c.classList.toggle('sel',on);});
+});
 }
 </script>
 </body>
