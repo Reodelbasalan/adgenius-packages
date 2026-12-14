@@ -121,9 +121,9 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;font-size:13px;color
 <main>
 <section class="hero"><div class="wrap">
   <div>
-    <span class="eyebrow">Pricing 2027</span>
-    <h1>Every service, <span>clearly priced</span></h1>
-    <p>Start with one solo service, or bundle them into a package and save. Ad spend is always paid separately to Meta.</p>
+    <span class="eyebrow">AdGenius Marketing Packages 2027</span>
+    <h1>Your complete marketing team, <span>one clear price</span></h1>
+    <p>Ads strategy, scroll-stopping creatives, consistent content, chatbots and on-site shoots, all handled by one team. Start with a solo service or bundle everything into a package and save. Ad spend is paid separately to Meta.</p>
   </div>
   <aside class="founder">
     <img src="assets/del.jpg" alt="Reodel Basalan, founder of AdGenius" width="112" height="112">
@@ -142,10 +142,9 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;font-size:13px;color
   </section>
 
   <section class="block" id="bonuses">
-    <div class="head"><span class="num">+</span><div><h2>Free bonuses</h2><p>Included with any service or package.</p></div></div>
+    <div class="head"><span class="num">+</span><div><h2>Free bonuses</h2><p>Included with any service or package when you need it.</p></div></div>
     <div class="free">
-      <div><b>ReplyReady Bot (Basic Chatbot)</b><i>FREE</i><br>Instant first reply, FAQ buttons and menu replies so no inquiry waits.</div>
-      <div><b>OfferLab (Offer Help)</b><i>FREE</i><br>We review your offer when it needs work: bundle, bonus and guarantee ideas, plus offer copy.</div>
+            <div><b>OfferLab (Offer Help)</b><i>FREE</i><br>We review your offer when it needs work: bundle, bonus and guarantee ideas, plus offer copy.</div>
     </div>
   </section>
 
@@ -199,16 +198,17 @@ const card=c=>`<article class="card${c.feat?' feat':''}">${c.badge?`<span class=
 
 const L={
 services:[
- {name:'AdLock',plain:'Ads Management',desc:'We run your Facebook and Instagram ads so your budget reaches the customers you want.',price:20000,per:'/month per page',after:'AdLock Scale for bigger budgets: ₱25,000/month per page',items:['Campaign structure and audience targeting','Creative testing plan','Budget scaling for winning ads','Pixel and conversion setup check','Report every 2 weeks'],best:'brands already spending on ads'},
+ {name:'AdLock',plain:'Ads Management',desc:'We run your Facebook and Instagram ads so your budget reaches the customers you want.',price:20000,per:'/month per page',after:'AdLock Scale for bigger budgets: ₱25,000/month per page',items:['Ads creative strategy','Campaign structure and audience targeting','Advanced setup for all campaigns','Pixel and conversion tracking setup','Budget scaling for winning ads','Report every 2 weeks'],best:'brands already spending on ads'},
  {name:'ScrollStop Pack',plain:'Creatives',desc:'Ad creatives made for your exact target market, with the creative strategy built in.',price:10000,items:['5 video ads + 20 image ads','Hooks and angles for your market','Script approval before production','Made from your footage or AI','9:16 + 1:1 sizes, captions included'],best:'brands that need fresh ads to test'},
  {name:'AlwaysOn Page',plain:'Social Media Posting',desc:'Consistent posting so your page looks active and trusted when ad viewers check it.',price:10000,per:'/month',items:['5 videos + 20 images','Scheduled on Facebook + Instagram','Captions written for you','30 days of posting'],best:'pages that look quiet or inactive'},
+ {name:'ReplyReady Bot',plain:'Basic Chatbot',desc:'Instant replies so no inquiry waits, without AI.',price:7000,per:'one-time setup',items:['Instant first reply','FAQ buttons and quick replies','Price and menu replies','Lead info capture'],best:'pages that get the same questions daily'},
  {name:'SmartReply AI',plain:'AI Chatbot',desc:'An AI assistant trained on your products that answers and follows up, day and night.',price:20000,per:'one-time setup',items:['Trained on your products, prices and FAQs','Answers inquiries 24/7','Qualifying questions for every lead','Follow-up messages','Hand-off to your team'],best:'businesses with many unanswered chats'},
- {name:'ConvertPage',plain:'Landing Page',desc:'A fast page where ad clicks turn into messages, bookings or orders.',price:1999,per:'starting',after:'Business pages ₱14,999 · Full websites from ₱34,999',items:['Mobile-first, fast loading','Messenger, WhatsApp or form buttons','Meta Pixel ready','Your own live link'],best:'ads that need a page to send traffic to'}
+ {name:'ConvertPage',plain:'Landing Page',desc:'A fast page where ad clicks turn into messages, bookings or orders.',price:2000,per:'landing page',after:'Full website: ₱15,000',items:['Mobile-first, fast loading','Messenger, WhatsApp or form buttons','Meta Pixel ready','Your own live link'],best:'ads that need a page to send traffic to'}
 ],
 featured:[
  {name:'Launch System',desc:'The right first step for serious ads.',price:26999,per:'/month',was:30000,items:['AdLock Core (Ads Management, 1 page)','ScrollStop Pack (Creatives): 5 videos + 20 images','Report every 2 weeks']},
  {name:'Growth System',desc:'Ads, fresh creatives and an active page.',price:34999,per:'/month',was:40000,badge:'MOST POPULAR',feat:1,items:['AdLock Core (Ads Management, 1 page)','ScrollStop Pack (Creatives): 5 videos + 20 images','AlwaysOn Page (Social Media Posting): 5 videos + 20 images','Fresh creatives every 2 weeks']},
- {name:'Full System',desc:'Hands-off marketing, run by our team.',price:44999,per:'/month',after:'3-month minimum',was:51667,wasNote:' a month',badge:'BEST VALUE',feat:1,items:['AdLock Scale (Ads Management, 1 page)','ScrollStop Pack (Creatives) + AlwaysOn Page (Social Media Posting): 10 videos + 40 images','SmartReply AI (AI Chatbot) free, worth ₱20,000','Monthly strategy call']}
+ {name:'Full System',desc:'Hands-off marketing, run by our team.',price:44999,per:'/month',after:'3-month minimum',was:51667,wasNote:' a month',badge:'BEST VALUE',feat:1,items:['AdLock Scale (Ads Management, 1 page)','ScrollStop Pack (Creatives) + AlwaysOn Page (Social Media Posting): 10 videos + 40 images','SmartReply AI (AI Chatbot) free, worth ₱20,000']}
 ],
 starter:[
  {name:'Content Duo',desc:'For brands that run their own ads.',price:17999,per:'/month',was:20000,items:['ScrollStop Pack (Creatives): 5 videos + 20 images','AlwaysOn Page (Social Media Posting): 5 videos + 20 images']},
@@ -217,14 +217,14 @@ starter:[
 ],
 systems:[
  {name:'Inquiry Machine',desc:'More inquiries, and an answer for every one.',price:29999,per:'/month',after:'3-month minimum',items:['AdLock Core (Ads Management, 1 page)','ScrollStop Pack (Creatives): 5 videos + 20 images','SmartReply AI (AI Chatbot) free, worth ₱20,000']},
- {name:'Sales Machine',desc:'New offer or relaunch: page, ads, chat and content.',price:59999,per:'first month',after:'Then ₱44,999/month, 3-month minimum',was:80000,items:['Everything in Full System','ConvertPage (Landing Page): business page','OfferLab (Offer Help) review before launch']}
+ {name:'Sales Machine',desc:'New offer or relaunch: page, ads, chat and content.',price:59999,per:'first month',after:'Then ₱44,999/month, 3-month minimum',was:80000,items:['Everything in Full System','ConvertPage (Full Website)','OfferLab (Offer Help) review before launch']}
 ],
 withshoot:[
- {name:'Shoot & Scale',desc:'Real footage, then we run the ads.',price:52999,was:58999,items:['ShootDay Ads 5 (Shoot + Live-Action Ads): 10 ads','AdLock Core (Ads Management, 1 page) for 1 month']},
- {name:'Premium Brand Launch',desc:'Our complete launch setup for 3 months.',price:159999,per:'3 months',was:173996,items:['ShootDay Ads 5 (Shoot + Live-Action Ads): 10 ads','Full System for 3 months']}
+ {name:'Shoot & Scale',desc:'Real footage, then we run the ads.',price:52999,was:59199,items:['ShootDay Ads 5 (Shoot + Live-Action Ads): 10 ads','AdLock Core (Ads Management, 1 page) for 1 month']},
+ {name:'Premium Brand Launch',desc:'Our complete launch setup for 3 months.',price:159999,per:'3 months',was:174196,items:['ShootDay Ads 5 (Shoot + Live-Action Ads): 10 ads','Full System for 3 months']}
 ],
-shootads:[[3,25999,6,1],[5,38999,10,1],[8,55999,16,2],[12,79999,24,3]].map(([n,p,a,m])=>({name:`ShootDay Ads ${n}`,plain:'Shoot + Live-Action Ads',desc:`${n} shoot videos edited into ${a} ready-to-run ads · ${P(Math.round(p/a))} per ad`,price:p,feat:n===5,badge:n===5?'BEST VALUE':'',items:[`${n} on-site videos, 30 seconds each`,`${a} edited ads, 2 hooks per video`,'9:16 + 1:1 sizes',`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${n} image creatives`]})),
-shootraw:[[3,13999,1,2],[5,18999,1,2],[8,26999,2,3],[12,35999,3,4]].map(([n,p,m,r])=>({name:`ShootDay Raw ${n}`,plain:'Raw Footage',desc:'Professional on-site shoot, raw files for your editor.',price:p,items:[`${n} videos, 30 seconds each`,`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]}))
+shootads:[[3,28199,6,1],[5,39199,10,1],[8,53399,16,2],[12,74499,24,3]].map(([n,p,a,m])=>({name:`ShootDay Ads ${n}`,plain:'Shoot + Live-Action Ads',desc:`${n} shoot videos edited into ${a} ready-to-run ads · ${P(Math.round(p/a))} per ad`,price:p,feat:n===5,badge:n===5?'BEST VALUE':'',items:[`${n} on-site videos, 30 seconds each`,`${a} edited ads, 2 hooks per video`,'9:16 + 1:1 sizes',`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${n} image creatives`]})),
+shootraw:[[3,16199,1,2],[5,19199,1,2],[8,24599,2,3],[12,31299,3,4]].map(([n,p,m,r])=>({name:`ShootDay Raw ${n}`,plain:'Raw Footage',desc:'Professional on-site shoot, raw files for your editor.',price:p,items:[`${n} videos, 30 seconds each`,`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]}))
 };
 document.querySelectorAll('[data-list]').forEach(g=>g.innerHTML=L[g.dataset.list].map(card).join(''));
 
