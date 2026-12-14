@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AdGenius | Pricing</title>
-<meta name="claude:search" content="Pricing page for AdGenius Marketing Agency in the Philippines. Visitors switch between packages, single services and on-site shoot rates, compare prices and message the team. Black and yellow design with animated cards and the AdGenius mascot logo.">
-<meta name="description" content="AdGenius pricing: ads management, creatives, social media posting, AI chatbot, on-site shoots and bundled packages.">
+<meta name="claude:search" content="Pricing page for AdGenius Marketing Agency in the Philippines, led by founder Reodel Basalan. Visitors browse a la carte services, bundled packages and on-site shoot rates in clear sections, then message the team. Black and yellow design with animated cards and the AdGenius mascot logo.">
+<meta name="description" content="AdGenius pricing: a la carte ads management, creatives, posting, AI chatbot and landing pages, bundled packages and on-site shoots.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AdGenius Pricing">
-<meta property="og:description" content="Ads management, creatives, posting, AI chatbot and on-site shoots. One team.">
+<meta property="og:description" content="A la carte services, packages and on-site shoots. One team for your ads.">
 <meta property="og:image" content="https://reodelbasalan.github.io/adgenius-packages/assets/og.jpg">
 <meta property="og:url" content="https://reodelbasalan.github.io/adgenius-packages/">
 <link rel="icon" href="assets/logo.png">
@@ -18,59 +18,80 @@
 <style>
 :root{--bg:#0A0A0A;--s1:#141414;--s2:#1C1C1C;--ink:#FFF;--mut:#A9A9A9;--y:#FFC21A;--y2:#FFE45C;--yi:#1F1400;--line:rgba(255,255,255,.1);--r:18px}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .top{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;letter-spacing:1px}
-.brand img{width:44px;height:44px;border-radius:10px}
+.brand img{width:42px;height:42px;border-radius:10px}
 .brand small{display:block;font-weight:400;font-size:11px;letter-spacing:.5px;color:var(--mut)}
+.seg{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--mut);padding:8px 14px;border-radius:999px;border:1px solid var(--line);transition:all .25s}
+.seg a b{color:var(--y);margin-right:6px}
+.seg a.on{background:var(--y);color:var(--yi);border-color:var(--y)}
+.seg a.on b{color:var(--yi)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--y);color:var(--yi);font-weight:800;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,194,26,.35)}
 .btn.line{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
 .btn.line:hover{border-color:var(--y);box-shadow:none}
-.hero{position:relative;padding:70px 0 34px;text-align:center;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-40% -20% auto;height:520px;background:radial-gradient(closest-side,rgba(255,194,26,.22),transparent);animation:glow 8s ease-in-out infinite alternate;pointer-events:none}
+.hero{position:relative;padding:56px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40% -20% auto;height:520px;background:radial-gradient(closest-side,rgba(255,194,26,.2),transparent);animation:glow 8s ease-in-out infinite alternate;pointer-events:none}
 @keyframes glow{to{transform:translateY(40px) scale(1.15);opacity:.7}}
+.hero .wrap{position:relative;display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.4fr 1fr}}
 .eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--y);border:1px solid rgba(255,194,26,.4);border-radius:999px;padding:5px 14px;margin-bottom:18px}
-h1{font-weight:800;font-size:clamp(34px,6vw,58px);line-height:1.05;letter-spacing:-1px}
+h1{font-weight:800;font-size:clamp(34px,5.6vw,56px);line-height:1.05;letter-spacing:-1px}
 h1 span{background:linear-gradient(90deg,var(--y),var(--y2),var(--y));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
 @keyframes shine{to{background-position:200%}}
-.hero p{color:var(--mut);font-size:clamp(16px,2.2vw,19px);max-width:640px;margin:16px auto 30px}
-.tabs{position:relative;display:inline-flex;background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:5px;gap:4px}
-.tabs button{position:relative;z-index:1;border:0;background:none;color:var(--mut);font:600 15px Poppins,sans-serif;padding:10px 20px;border-radius:999px;cursor:pointer;min-height:44px;transition:color .25s}
-.tabs button[aria-selected=true]{color:var(--yi)}
-.pill{position:absolute;top:5px;bottom:5px;border-radius:999px;background:var(--y);transition:left .35s cubic-bezier(.3,1.3,.5,1),width .35s cubic-bezier(.3,1.3,.5,1)}
-.panel{display:none;padding:26px 0 70px}
-.panel.on{display:block;animation:fade .45s ease}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}}
-.sub{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:34px 0 16px}
-.sub h2{font-size:clamp(22px,3.4vw,30px);font-weight:800}
-.sub p{color:var(--mut);font-size:14px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.hero p{color:var(--mut);font-size:clamp(16px,2.1vw,19px);max-width:600px;margin:16px 0 26px}
+.how{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;color:#DDD}
+.how span{background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.how b{color:var(--y)}
+.founder{background:linear-gradient(160deg,#2a2006,var(--s1) 60%);border:1px solid rgba(255,194,26,.45);border-radius:24px;padding:26px;display:flex;gap:20px;align-items:center;animation:rise .8s ease .2s backwards}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.founder img{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid var(--y);flex:none;box-shadow:0 0 0 6px rgba(255,194,26,.12)}
+.founder h3{font-size:20px;font-weight:800;line-height:1.2}
+.founder .role{color:var(--y);font-size:14px;font-weight:600}
+.founder p{color:var(--mut);font-size:14px;margin:8px 0 0}
+section.block{padding:54px 0 10px}
+.head{display:flex;gap:16px;align-items:flex-start;margin-bottom:8px}
+.num{flex:none;font-size:15px;font-weight:800;color:var(--yi);background:var(--y);border-radius:12px;width:44px;height:44px;display:grid;place-items:center}
+.head h2{font-size:clamp(26px,4vw,38px);font-weight:800;line-height:1.1}
+.head p{color:var(--mut);margin-top:6px;max-width:680px}
+.group{margin:30px 0 14px;font-size:14px;font-weight:600;letter-spacing:.5px;color:var(--y);display:flex;align-items:center;gap:12px}
+.group:after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .card{position:relative;background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,border-color .3s,box-shadow .3s;opacity:0;transform:translateY(24px)}
 .card.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-6px);border-color:rgba(255,194,26,.55);box-shadow:0 18px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,194,26,.15)}
+.card:hover{transform:translateY(-6px);border-color:rgba(255,194,26,.55);box-shadow:0 18px 40px rgba(0,0,0,.5)}
 .card.feat{background:linear-gradient(170deg,#2a2006 0%,var(--s1) 55%);border-color:rgba(255,194,26,.6)}
 .badge{position:absolute;top:-12px;left:24px;background:var(--y);color:var(--yi);font-size:11px;font-weight:800;letter-spacing:1px;padding:4px 12px;border-radius:999px}
-.card h3{font-size:22px;font-weight:800;line-height:1.15}
-.card .tag{font-size:13px;color:var(--y);font-weight:600}
-.price{font-size:38px;font-weight:800;line-height:1;letter-spacing:-1px}
+.card h3{font-size:22px;font-weight:800;line-height:1.2}
+.card h3 span{display:block;font-size:15px;font-weight:600;color:var(--y);margin-top:2px}
+.desc{font-size:14px;color:var(--mut)}
+.price{font-size:36px;font-weight:800;line-height:1;letter-spacing:-1px}
 .price small{font-size:14px;font-weight:400;color:var(--mut);letter-spacing:0;margin-left:4px}
 .after{font-size:13px;color:var(--mut);margin-top:-4px}
+.was{font-size:13px;color:var(--mut)}
+.was s{opacity:.8}
+.was b{color:var(--y2);font-weight:600}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.8px;color:var(--mut);text-transform:uppercase;margin-top:4px}
 .card ul{list-style:none;display:grid;gap:8px;font-size:15px;color:#DDD}
 .card li{position:relative;padding-left:26px}
 .card li:before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:rgba(255,194,26,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23FFC21A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/100%}
-.save{display:inline-block;align-self:flex-start;font-size:12px;font-weight:600;color:var(--y2);background:rgba(255,194,26,.1);border-radius:6px;padding:2px 8px}
+.best{font-size:13px;color:#DDD;background:var(--s2);border-radius:10px;padding:8px 12px}
+.best b{color:var(--y)}
 .card .btn{margin-top:auto;width:100%}
-.free{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
-.free div{flex:1 1 260px;background:var(--s2);border:1px dashed rgba(255,194,26,.45);border-radius:14px;padding:16px 18px;font-size:15px;color:#DDD}
+.free{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.free div{background:var(--s2);border:1px dashed rgba(255,194,26,.45);border-radius:14px;padding:18px 20px;font-size:15px;color:#DDD}
 .free b{color:var(--y)}
-.notes{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:26px;font-size:14px;color:var(--mut)}
+.free i{font-style:normal;display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;color:var(--yi);background:var(--y);border-radius:6px;padding:1px 8px;margin-left:6px}
+.notes{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:24px;font-size:14px;color:var(--mut)}
 .notes div{border-top:1px solid var(--line);padding-top:10px}
-.cta{margin:10px 0 70px;border-radius:24px;padding:46px 24px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(255,194,26,.28),transparent 70%),var(--s1);border:1px solid rgba(255,194,26,.35)}
+.cta{margin:60px 0 70px;border-radius:24px;padding:46px 24px;text-align:center;background:radial-gradient(circle at 50% 0,rgba(255,194,26,.28),transparent 70%),var(--s1);border:1px solid rgba(255,194,26,.35)}
 .cta h2{font-size:clamp(26px,4vw,40px);font-weight:800;line-height:1.1}
 .cta p{color:var(--mut);margin:12px auto 24px;max-width:520px}
 footer{border-top:1px solid var(--line);padding:26px 0 90px;font-size:13px;color:var(--mut);text-align:center}
@@ -78,38 +99,80 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;font-size:13px;color
 .sticky.show{transform:none}
 .sticky .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.6)}
 @media(min-width:900px){.sticky{display:none}footer{padding-bottom:26px}}
-@media(max-width:520px){.tabs button{padding:10px 13px;font-size:14px}header .btn{padding:8px 14px;min-height:40px;font-size:14px}.brand small{display:none}}
+@media(max-width:520px){header .btn{padding:8px 14px;min-height:40px;font-size:14px}.brand small{display:none}.founder{padding:20px;gap:14px}.founder img{width:84px;height:84px}}
 :focus-visible{outline:3px solid var(--y);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="#"><img src="assets/logo.png" alt="AdGenius Marketing Agency" width="44" height="44"><span>ADGENIUS<small>Marketing Agency</small></span></a>
-  <a class="btn msg" href="https://m.me/dell.basalan">Message us</a>
+  <div class="top">
+    <a class="brand" href="#"><img src="assets/logo.png" alt="AdGenius Marketing Agency" width="42" height="42"><span>ADGENIUS<small>Marketing Agency</small></span></a>
+    <a class="btn msg" href="https://m.me/dell.basalan">Message us</a>
+  </div>
+  <nav class="seg" aria-label="Pricing sections">
+    <a href="#services"><b>01</b>À la carte services</a>
+    <a href="#packages"><b>02</b>Packages</a>
+    <a href="#shoot"><b>03</b>On-site shoot</a>
+    <a href="#bonuses"><b>+</b>Free bonuses</a>
+  </nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
-  <span class="eyebrow">Pricing 2027</span>
-  <h1>Simple pricing for <span>ads that perform</span></h1>
-  <p>Ads management, creatives, social media posting, AI chatbots and on-site shoots. Pick one service or bundle them and save.</p>
-  <div class="tabs" role="tablist">
-    <span class="pill" id="pill"></span>
-    <button role="tab" aria-selected="true" data-t="packages">Packages</button>
-    <button role="tab" aria-selected="false" data-t="services">Services</button>
-    <button role="tab" aria-selected="false" data-t="shoot">On-site Shoot</button>
+  <div>
+    <span class="eyebrow">Pricing 2027</span>
+    <h1>Every service, <span>clearly priced</span></h1>
+    <p>Start with one service à la carte, or bundle them into a package and save. Ad spend is always paid separately to Meta.</p>
   </div>
+  <aside class="founder">
+    <img src="assets/del.jpg" alt="Reodel Basalan, founder of AdGenius" width="112" height="112">
+    <div>
+      <div class="role">Founder, AdGenius</div>
+      <h3>Reodel "Del" Basalan</h3>
+      <p>Facebook Ads expert for e-commerce, wellness and clinic brands. Message me directly to pick the right plan.</p>
+    </div>
+  </aside>
 </div></section>
 
 <div class="wrap">
-  <section class="panel on" id="packages"></section>
-  <section class="panel" id="services"></section>
-  <section class="panel" id="shoot"></section>
+  <section class="block" id="services">
+    <div class="head"><span class="num">01</span><div><h2>À la carte services</h2><p>Buy only what you need. Each service works on its own and can be combined later.</p></div></div>
+    <div class="grid" data-list="services"></div>
+  </section>
+
+  <section class="block" id="bonuses">
+    <div class="head"><span class="num">+</span><div><h2>Free bonuses</h2><p>Included with any service or package.</p></div></div>
+    <div class="free">
+      <div><b>ReplyReady Bot (Basic Chatbot)</b><i>FREE</i><br>Instant first reply, FAQ buttons and menu replies so no inquiry waits.</div>
+      <div><b>OfferLab (Offer Help)</b><i>FREE</i><br>We review your offer when it needs work: bundle, bonus and guarantee ideas, plus offer copy.</div>
+    </div>
+  </section>
+
+  <section class="block" id="packages">
+    <div class="head"><span class="num">02</span><div><h2>Packages</h2><p>Services bundled together for less. Every package includes the free bonuses. AdLock covers 1 Facebook page.</p></div></div>
+    <div class="group">Most chosen</div>
+    <div class="grid" data-list="featured"></div>
+    <div class="group">Starter bundles</div>
+    <div class="grid" data-list="starter"></div>
+    <div class="group">Complete systems</div>
+    <div class="grid" data-list="systems"></div>
+    <div class="group">With on-site shoot</div>
+    <div class="grid" data-list="withshoot"></div>
+  </section>
+
+  <section class="block" id="shoot">
+    <div class="head"><span class="num">03</span><div><h2>On-site shoot</h2><p>Real people, real footage. Choose edited ads ready to run, or raw files for your own editor.</p></div></div>
+    <div class="group">ShootDay Ads (Shoot + Live-Action Ads)</div>
+    <div class="grid" data-list="shootads"></div>
+    <div class="group">ShootDay Raw (Raw Footage)</div>
+    <div class="grid" data-list="shootraw"></div>
+    <div class="notes"><div>Covered areas: Metro Manila, Cavite and Laguna.</div><div>Other locations: additional transport fee.</div><div>Monthly package clients get 10% off any shoot.</div></div>
+  </section>
 
   <div class="cta">
     <h2>Not sure which one fits?</h2>
-    <p>Tell us about your business and your current ads. We will recommend the right package.</p>
+    <p>Tell us about your business and your current ads. We will recommend the right service or package.</p>
     <a class="btn msg" href="https://m.me/dell.basalan">Message us now</a>
   </div>
 </div>
@@ -120,72 +183,65 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;font-size:13px;color
 
 <script>
 {
-const P = n => '₱' + n.toLocaleString('en-US');
-const card = c => `<article class="card${c.feat?' feat':''}">${c.badge?`<span class="badge">${c.badge}</span>`:''}
-  <div><h3>${c.name}</h3><div class="tag">${c.tag}</div></div>
+const M='https://m.me/dell.basalan';
+const P=n=>'₱'+n.toLocaleString('en-US');
+const card=c=>`<article class="card${c.feat?' feat':''}">${c.badge?`<span class="badge">${c.badge}</span>`:''}
+  <h3>${c.name}${c.plain?`<span>(${c.plain})</span>`:''}</h3>
+  ${c.desc?`<div class="desc">${c.desc}</div>`:''}
   <div class="price" data-v="${c.price}">${P(c.price)}<small>${c.per||''}</small></div>
   ${c.after?`<div class="after">${c.after}</div>`:''}
-  ${c.save?`<span class="save">${c.save}</span>`:''}
+  ${c.was?`<div class="was">Separately <s>${P(c.was)}</s> · <b>save ${P(c.was-c.price)}</b>${c.wasNote||''}</div>`:''}
+  <div class="lbl">${c.lbl||"What's included"}</div>
   <ul>${c.items.map(i=>`<li>${i}</li>`).join('')}</ul>
-  ${c.btn!==false?`<a class="btn ${c.feat?'':'line'} msg" href="https://m.me/dell.basalan">Get ${c.name}</a>`:''}
+  ${c.best?`<div class="best"><b>Best for:</b> ${c.best}</div>`:''}
+  <a class="btn ${c.feat?'':'line'} msg" href="${M}">Get ${c.name}</a>
 </article>`;
-const block = (title, note, list) => `<div class="sub"><h2>${title}</h2><p>${note}</p></div><div class="grid">${list.map(card).join('')}</div>`;
 
-const featured = [
- {name:'Launch System',tag:'Ads + Creatives',price:26999,per:'/month',save:'Save ₱3,001 a month',items:['AdLock Core: ads management for 1 page','ScrollStop Pack: 5 videos + 20 images','Creative testing plan','Report every 2 weeks']},
- {name:'Growth System',tag:'Ads + Creatives + Posting',price:34999,per:'/month',badge:'MOST POPULAR',feat:1,save:'Save ₱5,001 a month',items:['AdLock Core: ads management for 1 page','ScrollStop Pack: 5 videos + 20 images','AlwaysOn Page: 5 videos + 20 images posted','Fresh creatives every 2 weeks']},
- {name:'Full System',tag:'Hands-off marketing',price:44999,per:'/month',after:'3-month minimum',badge:'BEST VALUE',feat:1,save:'AI Chatbot included free',items:['AdLock Scale: ads management for 1 page','Creatives + posting: 10 videos + 40 images','SmartReply AI chatbot (₱20,000 value)','Monthly strategy call']}
-];
-const combos = [
- {name:'Content Duo',tag:'Creatives + Posting',price:17999,per:'/month',items:['ScrollStop Pack (creatives)','AlwaysOn Page (posting)','10 videos + 40 images']},
- {name:'Self-Run Kit',tag:'Creatives + AI Chatbot',price:24999,per:'first month',after:'Then ₱10,000/month',items:['ScrollStop Pack (creatives)','SmartReply AI chatbot setup','For brands that run their own ads']},
- {name:'Inquiry Machine',tag:'Ads + Creatives + AI Chat',price:29999,per:'/month',after:'3-month minimum',items:['AdLock Core (1 page)','ScrollStop Pack (creatives)','SmartReply AI chatbot free']},
- {name:'Lead-to-Sale',tag:'Ads + AI Chatbot',price:34999,per:'first month',after:'Then ₱20,000/month',items:['AdLock Core (1 page)','SmartReply AI chatbot setup','For brands with creatives ready']},
- {name:'Sales Machine',tag:'Full System + Landing Page',price:59999,per:'first month',after:'Then ₱44,999/month, 3-month minimum',items:['Everything in Full System','ConvertPage landing page','Offer review included']},
- {name:'Shoot & Scale',tag:'Shoot + Ads',price:52999,items:['ShootDay Ads 5: 10 live-action ads','AdLock Core for 1 month','Real footage, run for you']},
- {name:'Premium Brand Launch',tag:'Shoot + Full System',price:159999,per:'3 months',items:['ShootDay Ads 5: 10 live-action ads','Full System for 3 months','Our complete launch setup']}
-];
-const services = [
- {name:'AdLock',tag:'Ads Management',price:20000,per:'/month per page',after:'Scale plan for larger budgets: ₱25,000/month',items:['Campaign structure and targeting','Creative testing plan','Scaling the winners','Report every 2 weeks']},
- {name:'ScrollStop Pack',tag:'Creatives',price:10000,items:['5 video ads + 20 image ads','Hooks and angles for your market','From your footage or AI','9:16 + 1:1 sizes, captions included']},
- {name:'AlwaysOn Page',tag:'Social Media Posting',price:10000,per:'/month',items:['5 videos + 20 images','Scheduled on Facebook + Instagram','Captions included','An active, trusted page']},
- {name:'SmartReply AI',tag:'AI Chatbot',price:20000,per:'one-time',items:['Trained on your products and offers','Answers inquiries 24/7','Qualifying questions + follow-ups','Hand-off to your team']},
- {name:'ConvertPage',tag:'Landing Page',price:1999,per:'starting',after:'Business pages ₱14,999 · Full sites from ₱34,999',items:['Mobile-first, fast loading','Messenger, WhatsApp or form buttons','Meta Pixel ready']}
-];
-const raw = [[3,13999,1,2],[5,18999,1,2],[8,26999,2,3],[12,35999,3,4]].map(([n,p,m,r])=>({name:`${n}-Video Shoot`,tag:'Raw footage for your editor',price:p,items:[`${n} videos, 30 seconds each`,`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]}));
-const ads = [[3,25999,6,1],[5,38999,10,1],[8,55999,16,2],[12,79999,24,3]].map(([n,p,a,m])=>({name:`${n}-Video Shoot + Ads`,tag:`${a} ready-to-run ads · ${P(Math.round(p/a))} per ad`,price:p,feat:n===5,badge:n===5?'BEST VALUE':'',items:[`${n} on-site videos, 30 seconds`,`${a} edited ads, 2 hooks per video`,'9:16 + 1:1 sizes',`${m} model${m>1?'s':''} / speaker${m>1?'s':''}`,`${n} image creatives`]}));
+const L={
+services:[
+ {name:'AdLock',plain:'Ads Management',desc:'We run your Facebook and Instagram ads so your budget reaches the customers you want.',price:20000,per:'/month per page',after:'AdLock Scale for bigger budgets: ₱25,000/month per page',items:['Campaign structure and audience targeting','Creative testing plan','Budget scaling for winning ads','Pixel and conversion setup check','Report every 2 weeks'],best:'brands already spending on ads'},
+ {name:'ScrollStop Pack',plain:'Creatives',desc:'Ad creatives made for your exact target market, with the creative strategy built in.',price:10000,items:['5 video ads + 20 image ads','Hooks and angles for your market','Script approval before production','Made from your footage or AI','9:16 + 1:1 sizes, captions included'],best:'brands that need fresh ads to test'},
+ {name:'AlwaysOn Page',plain:'Social Media Posting',desc:'Consistent posting so your page looks active and trusted when ad viewers check it.',price:10000,per:'/month',items:['5 videos + 20 images','Scheduled on Facebook + Instagram','Captions written for you','30 days of posting'],best:'pages that look quiet or inactive'},
+ {name:'SmartReply AI',plain:'AI Chatbot',desc:'An AI assistant trained on your products that answers and follows up, day and night.',price:20000,per:'one-time setup',items:['Trained on your products, prices and FAQs','Answers inquiries 24/7','Qualifying questions for every lead','Follow-up messages','Hand-off to your team'],best:'businesses with many unanswered chats'},
+ {name:'ConvertPage',plain:'Landing Page',desc:'A fast page where ad clicks turn into messages, bookings or orders.',price:1999,per:'starting',after:'Business pages ₱14,999 · Full websites from ₱34,999',items:['Mobile-first, fast loading','Messenger, WhatsApp or form buttons','Meta Pixel ready','Your own live link'],best:'ads that need a page to send traffic to'}
+],
+featured:[
+ {name:'Launch System',desc:'The right first step for serious ads.',price:26999,per:'/month',was:30000,items:['AdLock Core (Ads Management, 1 page)','ScrollStop Pack (Creatives): 5 videos + 20 images','Report every 2 weeks']},
+ {name:'Growth System',desc:'Ads, fresh creatives and an active page.',price:34999,per:'/month',was:40000,badge:'MOST POPULAR',feat:1,items:['AdLock Core (Ads Management, 1 page)','ScrollStop Pack (Creatives): 5 videos + 20 images','AlwaysOn Page (Social Media Posting): 5 videos + 20 images','Fresh creatives every 2 weeks']},
+ {name:'Full System',desc:'Hands-off marketing, run by our team.',price:44999,per:'/month',after:'3-month minimum',was:51667,wasNote:' a month',badge:'BEST VALUE',feat:1,items:['AdLock Scale (Ads Management, 1 page)','ScrollStop Pack (Creatives) + AlwaysOn Page (Social Media Posting): 10 videos + 40 images','SmartReply AI (AI Chatbot) free, worth ₱20,000','Monthly strategy call']}
+],
+starter:[
+ {name:'Content Duo',desc:'For brands that run their own ads.',price:17999,per:'/month',was:20000,items:['ScrollStop Pack (Creatives): 5 videos + 20 images','AlwaysOn Page (Social Media Posting): 5 videos + 20 images']},
+ {name:'Self-Run Kit',desc:'Creatives plus a chatbot that never sleeps.',price:24999,per:'first month',after:'Then ₱10,000/month',was:30000,items:['ScrollStop Pack (Creatives): 5 videos + 20 images','SmartReply AI (AI Chatbot) setup']},
+ {name:'Lead-to-Sale',desc:'Already have creatives? We run ads and chat.',price:34999,per:'first month',after:'Then ₱20,000/month',was:40000,items:['AdLock Core (Ads Management, 1 page)','SmartReply AI (AI Chatbot) setup']}
+],
+systems:[
+ {name:'Inquiry Machine',desc:'More inquiries, and an answer for every one.',price:29999,per:'/month',after:'3-month minimum',items:['AdLock Core (Ads Management, 1 page)','ScrollStop Pack (Creatives): 5 videos + 20 images','SmartReply AI (AI Chatbot) free, worth ₱20,000']},
+ {name:'Sales Machine',desc:'New offer or relaunch: page, ads, chat and content.',price:59999,per:'first month',after:'Then ₱44,999/month, 3-month minimum',was:80000,items:['Everything in Full System','ConvertPage (Landing Page): business page','OfferLab (Offer Help) review before launch']}
+],
+withshoot:[
+ {name:'Shoot & Scale',desc:'Real footage, then we run the ads.',price:52999,was:58999,items:['ShootDay Ads 5 (Shoot + Live-Action Ads): 10 ads','AdLock Core (Ads Management, 1 page) for 1 month']},
+ {name:'Premium Brand Launch',desc:'Our complete launch setup for 3 months.',price:159999,per:'3 months',was:173996,items:['ShootDay Ads 5 (Shoot + Live-Action Ads): 10 ads','Full System for 3 months']}
+],
+shootads:[[3,25999,6,1],[5,38999,10,1],[8,55999,16,2],[12,79999,24,3]].map(([n,p,a,m])=>({name:`ShootDay Ads ${n}`,plain:'Shoot + Live-Action Ads',desc:`${n} shoot videos edited into ${a} ready-to-run ads · ${P(Math.round(p/a))} per ad`,price:p,feat:n===5,badge:n===5?'BEST VALUE':'',items:[`${n} on-site videos, 30 seconds each`,`${a} edited ads, 2 hooks per video`,'9:16 + 1:1 sizes',`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${n} image creatives`]})),
+shootraw:[[3,13999,1,2],[5,18999,1,2],[8,26999,2,3],[12,35999,3,4]].map(([n,p,m,r])=>({name:`ShootDay Raw ${n}`,plain:'Raw Footage',desc:'Professional on-site shoot, raw files for your editor.',price:p,items:[`${n} videos, 30 seconds each`,`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]}))
+};
+document.querySelectorAll('[data-list]').forEach(g=>g.innerHTML=L[g.dataset.list].map(card).join(''));
 
-document.getElementById('packages').innerHTML =
-  block('Most chosen','Ad spend is separate. AdLock covers 1 Facebook page.',featured) +
-  block('All packages','Mix and match services for less.',combos) +
-  `<div class="free"><div><b>Free with every package:</b> basic chatbot for instant replies, plus offer help when your offer needs work.</div><div><b>Add a shoot:</b> 10% off any On-site Shoot package with a monthly plan.</div></div>`;
-document.getElementById('services').innerHTML =
-  block('Single services','Buy one, or bundle them in a package and save.',services) +
-  `<div class="free"><div><b>Free bonuses:</b> basic chatbot and offer help come with any service.</div></div>`;
-document.getElementById('shoot').innerHTML =
-  block('Shoot + Ads','We shoot, then edit every video into 2 ad angles.',ads) +
-  block('Raw Shoot','Professional on-site shoot, raw files for your editor.',raw.map(c=>({...c,btn:true}))) +
-  `<div class="notes"><div>Covered areas: Metro Manila, Cavite and Laguna.</div><div>Other locations: additional transport fee.</div><div>Monthly package clients get 10% off any shoot.</div></div>`;
-
-const io = new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return;
-  const c=e.target, i=[...c.parentNode.children].indexOf(c);
-  setTimeout(()=>{ c.classList.add('in'); count(c.querySelector('.price')); }, i*90);
-  io.unobserve(c); }),{threshold:.15});
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-function count(el){ if(!el||reduce) return; const v=+el.dataset.v, sm=el.querySelector('small'), t0=performance.now();
-  const step=t=>{ const k=Math.min(1,(t-t0)/900), e=1-Math.pow(1-k,3); el.firstChild.textContent=P(Math.round(v*e)); if(k<1) requestAnimationFrame(step); };
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){ if(!el||reduce) return; const v=+el.dataset.v, t0=performance.now();
+  const step=t=>{const k=Math.min(1,(t-t0)/900),e=1-Math.pow(1-k,3); el.firstChild.textContent=P(Math.round(v*e)); if(k<1) requestAnimationFrame(step);};
   el.firstChild.textContent=P(0); requestAnimationFrame(step); }
-const watch = p => p.querySelectorAll('.card:not(.in)').forEach(c=>io.observe(c));
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return;
+  const c=e.target,i=[...c.parentNode.children].indexOf(c);
+  setTimeout(()=>{c.classList.add('in'); count(c.querySelector('.price'));},i*90); io.unobserve(c);}),{threshold:.12});
+document.querySelectorAll('.card').forEach(c=>io.observe(c));
 
-const pill=document.getElementById('pill'), btns=[...document.querySelectorAll('.tabs button')];
-function movePill(b){ pill.style.left=b.offsetLeft+'px'; pill.style.width=b.offsetWidth+'px'; }
-function show(t){ btns.forEach(b=>{ const on=b.dataset.t===t; b.setAttribute('aria-selected',on); if(on) movePill(b); });
-  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===t)); watch(document.getElementById(t)); }
-btns.forEach(b=>b.addEventListener('click',()=>{ show(b.dataset.t); history.replaceState(null,'','#'+b.dataset.t); }));
-addEventListener('resize',()=>movePill(btns.find(b=>b.getAttribute('aria-selected')==='true')));
-const fromHash=()=>{const h=location.hash.slice(1); show(['packages','services','shoot'].includes(h)?h:'packages');};
-fromHash(); addEventListener('hashchange',fromHash);
-document.fonts && document.fonts.ready.then(()=>movePill(btns.find(b=>b.getAttribute('aria-selected')==='true')));
+const links=[...document.querySelectorAll('.seg a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return;
+  links.forEach(a=>{const on=a.getAttribute('href')==='#'+e.target.id; a.classList.toggle('on',on); if(on){const n=a.parentNode; n.scrollTo({left:a.offsetLeft-(n.clientWidth-a.offsetWidth)/2,behavior:reduce?'auto':'smooth'});}});
+}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section.block').forEach(s=>spy.observe(s));
 
 const sticky=document.getElementById('sticky');
 new IntersectionObserver(([e])=>sticky.classList.toggle('show',!e.isIntersecting)).observe(document.querySelector('.hero'));
