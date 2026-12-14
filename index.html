@@ -169,8 +169,11 @@ footer{border-top:1px solid var(--line);padding:26px 0 90px;font-size:13px;color
   </section>
 
   <section class="block" id="shoot">
-    <div class="head"><span class="num">03</span><div><h2>On-site shoot</h2><p>Real model, real footage, edited and ready to run. Transportation and meals for the shoot team are covered by the client.</p></div></div>
-    <div class="grid" data-list="shoot"></div>
+    <div class="head"><span class="num">03</span><div><h2>On-site shoot</h2><p>Real model, real footage. Get edited live-action video ads ready to run, or raw files for your own editor. Transportation and meals for the shoot team are covered by the client.</p></div></div>
+    <div class="group">ShootDay Live-Action (Shoot + Edited Video Ads)</div>
+    <div class="grid" data-list="shootlive"></div>
+    <div class="group">ShootDay Raw (Raw Footage)</div>
+    <div class="grid" data-list="shootraw"></div>
     <div class="notes"><div>Service areas: Metro Manila, Cavite and Laguna.</div><div><b style="color:var(--y)">Client covers</b> the shoot team's transportation (gas or fare) and meals on shoot day.</div><div>Monthly package clients get 10% off any shoot.</div></div>
   </section>
 
@@ -225,10 +228,11 @@ systems:[
  {name:'Sales Machine',desc:'New offer or relaunch: page, ads, chat and content.',price:59999,per:'first month',after:'Then ₱44,999/month, 3-month minimum',was:80000,items:['Everything in Full System','ConvertPage (Full Website)','OfferLab (Offer Help) review before launch']}
 ],
 withshoot:[
- {name:'Shoot & Scale',desc:'Real footage, then we run the ads.',price:36999,was:39199,items:['ShootDay 5 (On-site Shoot): 5 edited videos','AdLock Core (Ads Management, 1 page) for 1 month']},
- {name:'Premium Brand Launch',desc:'Our complete launch setup for 3 months.',price:149999,per:'3 months',was:154196,items:['ShootDay 5 (On-site Shoot): 5 edited videos','Full System for 3 months']}
+ {name:'Shoot & Scale',desc:'Real footage, then we run the ads.',price:45999,was:48699,items:['ShootDay Live-Action 5 (Shoot + Edited Video Ads): 5 ads','AdLock Core (Ads Management, 1 page) for 1 month']},
+ {name:'Premium Brand Launch',desc:'Our complete launch setup for 3 months.',price:154999,per:'3 months',was:163696,items:['ShootDay Live-Action 5 (Shoot + Edited Video Ads): 5 ads','Full System for 3 months']}
 ],
-shoot:[[3,16199,1,2],[5,19199,1,2],[8,24599,2,3],[12,31299,3,4]].map(([n,p,m,r])=>({name:`ShootDay ${n}`,plain:'On-site Shoot',desc:`${n} on-site videos, edited and ready to run.`,price:p,feat:n===5,badge:n===5?'BEST VALUE':'',items:[`${n} edited videos, 30 seconds each`,`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]}))
+shootlive:[[3,22199,1,2,1999],[5,28699,1,2,1899],[8,39399,2,3,1849],[12,52899,3,4,1799]].map(([n,p,m,r,e])=>({name:`ShootDay Live-Action ${n}`,plain:'Shoot + Edited Video Ads',desc:`${n} on-site videos edited into live-action ads · editing ${P(e)} per video`,price:p,feat:n===5,badge:n===5?'BEST VALUE':'',items:[`${n} live-action video ads, 30 seconds each`,'Edited with hooks, captions, music + SFX','9:16 + 1:1 sizes',`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]})),
+shootraw:[[3,16199,1,2],[5,19199,1,2],[8,24599,2,3],[12,31299,3,4]].map(([n,p,m,r])=>({name:`ShootDay Raw ${n}`,plain:'Raw Footage',desc:'Professional on-site shoot, raw files for your own editor.',price:p,items:[`${n} raw videos, 30 seconds each`,`${m} model${m>1?'s':''} / brand speaker${m>1?'s':''}`,'Scriptwriting + hooks',`${r} rounds of revision`,`${n} image creatives`]}))
 };
 document.querySelectorAll('[data-list]').forEach(g=>g.innerHTML=L[g.dataset.list].map(card).join(''));
 
