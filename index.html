@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdGenius | Your Ads Team in One</title>
+<meta name="claude:search" content="Sales landing page for AdGenius, a Philippine ads agency. Visitors compare ads management, creatives, posting, AI chatbot and on-site shoot packages with prices, watch sample ads and message the team. Black and yellow design with the AdGenius mascot logo with package cards and FAQ.">
+<meta name="description" content="Ads, creatives, posting at AI chatbot, isang team. Para sa negosyong nag-a-ads at gustong tumama sa tamang customer.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mahina ang ads mo? Check the creative.">
+<meta property="og:description" content="Ads, creatives, posting at AI chatbot: isang team, buong sistema. AdGenius.">
+<meta property="og:image" content="https://reodelbasalan.github.io/adgenius-packages/assets/og.jpg">
+<meta property="og:url" content="https://reodelbasalan.github.io/adgenius-packages/">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;800&display=swap" rel="stylesheet">
+<!-- META PIXEL: paste Del's Pixel ID, then uncomment
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','PIXEL_ID');fbq('track','PageView');
+</script>
+-->
+<style>
+:root{
+  --bg:#0B0B0B; --surface:#171717; --ink:#FFFFFF; --muted:#C9C9C9;
+  --accent:#FFC21A; --accent-ink:#2B1A00; --violet:#FFE45C; --brand:#FFB800; --line:rgba(255,255,255,.13);
+  --radius:16px; --max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:72px}
+img,video,iframe{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+section{padding:56px 0}
+h1{font-weight:800;font-size:clamp(30px,7vw,52px);line-height:1.1;letter-spacing:-.5px}
+h2{font-weight:800;font-size:clamp(24px,5vw,38px);line-height:1.15;margin-bottom:14px}
+h3{font-weight:800;font-size:19px;margin-bottom:6px}
+.brandmark{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;color:var(--ink);text-decoration:none;font-size:15px}
+.brandmark img{flex:none;border-radius:10px}.brandmark{font-size:20px;color:#FFE45C;-webkit-text-stroke:.5px #2B1A00;letter-spacing:1px}
+p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);margin:14px 0 22px}
+.hl{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.trust{font-size:14px;color:var(--muted);margin-top:10px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,11,11,.94);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header .btn{min-height:40px;padding:8px 16px;font-size:14px}
+.hero{padding-top:36px;background:radial-gradient(circle at 70% 10%,rgba(255,184,0,.22),transparent 55%)}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.hero-phone{justify-self:center;width:min(64vw,270px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:3px solid var(--accent);background:var(--surface)}
+.hero-phone video{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.3fr 1fr}}
+.tagline{display:inline-block;font-size:13px;font-weight:800;letter-spacing:1px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card p{color:var(--muted);font-size:16px}
+.card .name{font-size:13px;font-weight:800;color:var(--violet);letter-spacing:.5px;text-transform:uppercase}
+.step-n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;margin-bottom:10px}
+ul.check{list-style:none}
+ul.check li{padding-left:28px;position:relative;margin:8px 0;font-size:16px}
+ul.check li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.price{font-size:clamp(32px,7vw,44px);font-weight:800;color:var(--accent);line-height:1.1}
+.price small{font-size:15px;color:var(--muted);font-weight:400}
+.pkg{position:relative;display:flex;flex-direction:column;gap:8px}
+.pkg.feat{border:2px solid var(--accent);background:linear-gradient(180deg,#2a2208,var(--surface))}
+.pkg .badge{position:absolute;top:-12px;right:16px;background:var(--accent);color:var(--accent-ink);font-size:12px;font-weight:800;letter-spacing:1px;padding:3px 12px;border-radius:999px}
+.pkg .btn{margin-top:auto}
+.sample{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;padding:2px 8px;border:1px solid var(--accent);color:var(--accent);border-radius:6px}
+.todo{background:#ff3b30;color:#fff;padding:0 6px;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:400;font-size:13px}
+td b{color:var(--ink)}
+td.p{color:var(--accent);font-weight:800;white-space:nowrap}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px 12px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--accent);font-weight:800}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+.center{text-align:center}
+.alt{background:#121212}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted);text-align:center}
+footer a{color:var(--muted)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:rgba(11,11,11,.96);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;min-height:48px;padding:10px 20px}
+.cta.unset{outline:3px dashed #ff3b30}
+.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.phones{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.phone{flex:0 0 min(46%,230px);scroll-snap-align:start;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:2px solid var(--line);background:var(--surface)}
+.phone video{width:100%;height:100%;object-fit:cover}
+.flow{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));counter-reset:f}
+.flow .card{padding:18px}
+@media(max-width:400px){.bm-text{font-size:12px}}
+.btn.sm{font-size:15px}
+@media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brandmark" href="#"><img src="assets/logo.png" alt="AdGenius Marketing Agency" width="48" height="48"><span class="bm-text">ADGENIUS</span></a>
+  <a class="btn cta" href="#">Message us</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="tagline">PARA SA NEGOSYONG NAG-A-ADS</span>
+    <h1 id="headline">Mahina ang ads mo? <span class="hl">Check the creative.</span></h1>
+    <p class="lead">Kami ang ads team mo: tamang ads structure, creatives na tailored sa market mo, active na page at AI chat na sumasagot 24/7. Isang team, buong sistema.</p>
+    <a class="btn cta" href="#">I-message kami + anong business mo</a>
+    <p class="trust">Script approval muna bago gawin · Report every 2 weeks · Hiwalay ang ad spend</p>
+  </div>
+  <div class="hero-phone"><video controls playsinline preload="none" poster="assets/s1.jpg" src="assets/s1.mp4" aria-label="Sample ad by AdGenius"></video></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Hindi lang targeting ang problema</h2>
+  <div class="grid">
+    <div class="card"><h3>"Nag-a-ads ako pero sayang lang."</h3><p>Iisang video ang paulit-ulit, kaya napapagod ang audience at tumataas ang cost.</p></div>
+    <div class="card"><h3>"Ako pa rin lahat."</h3><p>Gawa ng content, post, reply, ads. Walang oras para ayusin ang marketing.</p></div>
+    <div class="card"><h3>"Wala akong marketing team."</h3><p>Editor, writer, ads manager: tatlong tao ang kailangan, isang budget lang ang meron.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Ang system: <span class="hl">offer, ads, creatives, page, chat</span></h2>
+  <p class="lead">Bawat parte may trabaho. Ads ang magdadala ng benta; ang iba, sinisigurado na walang leak.</p>
+  <div class="flow">
+    <div class="card"><span class="step-n">1</span><div class="name">OfferLab</div><h3>Offer Help</h3><p>Inaayos namin ang offer mo kung kailangan. FREE.</p></div>
+    <div class="card"><span class="step-n">2</span><div class="name">ScrollStop Pack</div><h3>Creatives</h3><p>Hooks at angles para sa mismong target market mo.</p></div>
+    <div class="card"><span class="step-n">3</span><div class="name">AdLock</div><h3>Ads Management</h3><p>Structure, targeting, testing, scaling ng panalo.</p></div>
+    <div class="card"><span class="step-n">4</span><div class="name">AlwaysOn Page</div><h3>Posting</h3><p>Active at legit ang page kapag tiningnan ng customer.</p></div>
+    <div class="card"><span class="step-n">5</span><div class="name">SmartReply AI</div><h3>AI Chatbot</h3><p>Sumasagot, nagtatanong at nag-follow up, 24/7.</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Mga ad na gawa namin</h2>
+  <p class="lead">Ilan sa sarili naming ads. I-tap para panoorin.</p>
+  <div class="phones">
+    <div class="phone"><video controls playsinline preload="none" poster="assets/s2.jpg" src="assets/s2.mp4" aria-label="Sample ad 2"></video></div>
+    <div class="phone"><video controls playsinline preload="none" poster="assets/s3.jpg" src="assets/s3.mp4" aria-label="Sample ad 3"></video></div>
+    <div class="phone"><video controls playsinline preload="none" poster="assets/s1.jpg" src="assets/s1.mp4" aria-label="Sample ad 1"></video></div>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <h2>Pumili ng <span class="hl">package</span></h2>
+  <p class="lead">Lahat ng package: FREE Basic Chatbot + Offer Help. AdLock = per FB page. Hiwalay ang ad spend.</p>
+  <div class="grid">
+    <div class="card pkg">
+      <div class="name">Start here</div>
+      <h3>Launch System</h3>
+      <div class="price">₱26,999 <small>/month</small></div>
+      <ul class="check"><li>AdLock Core (Ads Management, 1 page)</li><li>ScrollStop Pack (5 videos + 20 images)</li><li>Report every 2 weeks</li></ul>
+      <a class="btn ghost cta" href="#">Launch System ang gusto ko</a>
+    </div>
+    <div class="card pkg feat">
+      <span class="badge">MOST POPULAR</span>
+      <div class="name">Results + active page</div>
+      <h3>Growth System</h3>
+      <div class="price">₱34,999 <small>/month</small></div>
+      <ul class="check"><li>AdLock Core (Ads Management, 1 page)</li><li>ScrollStop Pack (5 videos + 20 images)</li><li>AlwaysOn Page (5 videos + 20 images posted)</li><li>Bagong creatives every 2 weeks</li></ul>
+      <a class="btn cta" href="#">Growth System ang gusto ko</a>
+    </div>
+    <div class="card pkg feat">
+      <span class="badge">BEST VALUE</span>
+      <div class="name">Hands-off marketing</div>
+      <h3>Full System</h3>
+      <div class="price">₱44,999 <small>/month, 3 months</small></div>
+      <ul class="check"><li>AdLock Scale (Ads Management, 1 page)</li><li>Creatives + Posting (10 videos + 40 images)</li><li>SmartReply AI (AI Chatbot) FREE, worth ₱20,000</li><li>Monthly strategy call</li></ul>
+      <a class="btn cta" href="#">Full System ang gusto ko</a>
+    </div>
+  </div>
+
+  <details style="margin-top:22px"><summary>Lahat ng combo packages</summary>
+  <div class="tablewrap" style="margin-top:12px"><table>
+    <tr><th>Combo</th><th>Laman</th><th>Presyo</th></tr>
+    <tr><td><b>Content Duo</b></td><td>ScrollStop Pack (Creatives) + AlwaysOn Page (Posting)</td><td class="p">₱17,999/mo</td></tr>
+    <tr><td><b>Self-Run Kit</b></td><td>ScrollStop Pack + SmartReply AI (AI Chatbot)</td><td class="p">₱24,999 1st mo<br><small>then ₱10,000/mo</small></td></tr>
+    <tr><td><b>Inquiry Machine</b></td><td>AdLock Core + ScrollStop Pack + SmartReply AI FREE</td><td class="p">₱29,999/mo<br><small>3 months</small></td></tr>
+    <tr><td><b>Lead-to-Sale</b></td><td>AdLock Core + SmartReply AI</td><td class="p">₱34,999 1st mo<br><small>then ₱20,000/mo</small></td></tr>
+    <tr><td><b>Sales Machine</b></td><td>Full System + ConvertPage (Landing Page)</td><td class="p">₱59,999 1st mo<br><small>then ₱44,999/mo</small></td></tr>
+    <tr><td><b>Shoot &amp; Scale</b></td><td>ShootDay Ads 5 (10 ads) + AdLock Core (1 month)</td><td class="p">₱52,999</td></tr>
+    <tr><td><b>Premium Brand Launch</b></td><td>ShootDay Ads 5 + Full System (3 months)</td><td class="p">₱159,999</td></tr>
+  </table></div></details>
+
+  <details><summary>Single services</summary>
+  <div class="tablewrap" style="margin-top:12px"><table>
+    <tr><th>Service</th><th>Laman</th><th>Presyo</th></tr>
+    <tr><td><b>AdLock</b><br><small>Ads Management</small></td><td>Structure, targeting, testing, scaling, report every 2 weeks</td><td class="p">₱20,000/mo per page<br><small>Scale: ₱25,000</small></td></tr>
+    <tr><td><b>ScrollStop Pack</b><br><small>Creatives</small></td><td>5 videos + 20 images, from your raw or AI</td><td class="p">₱10,000</td></tr>
+    <tr><td><b>AlwaysOn Page</b><br><small>Posting</small></td><td>5 videos + 20 images, scheduled FB + IG, 30 days</td><td class="p">₱10,000/mo</td></tr>
+    <tr><td><b>SmartReply AI</b><br><small>AI Chatbot</small></td><td>Trained on your business, answers 24/7, follow-ups</td><td class="p">₱20,000</td></tr>
+    <tr><td><b>ConvertPage</b><br><small>Landing Page</small></td><td>Mobile-first page, Messenger/form buttons, Pixel ready</td><td class="p">from ₱1,999</td></tr>
+  </table></div></details>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Gusto mo ng <span class="hl">totoong tao</span> sa ads mo?</h2>
+  <p class="lead">On-site shoot with a model sa Metro Manila, Cavite at Laguna. Isang shoot, doble ang ads na mate-test mo.</p>
+  <div class="split">
+    <div class="card pkg">
+      <div class="name">ShootDay Raw</div>
+      <h3>Raw videos para sa editor mo</h3>
+      <div class="price">₱13,999 <small>3 videos</small></div>
+      <ul class="check"><li>5 videos ₱18,999 · 8 videos ₱26,999 · 12 videos ₱35,999</li><li>Model / brand speaker, script + hooks, image creatives</li></ul>
+    </div>
+    <div class="card pkg feat">
+      <span class="badge">BEST VALUE</span>
+      <div class="name">ShootDay Ads</div>
+      <h3>Shoot + live-action ads, 2 angles bawat video</h3>
+      <div class="price">₱38,999 <small>5 videos → 10 ads</small></div>
+      <ul class="check"><li>3 → 6 ads ₱25,999 · 8 → 16 ads ₱55,999 · 12 → 24 ads ₱79,999</li><li>9:16 + 1:1, ready to run</li></ul>
+      <a class="btn cta" href="#">Gusto ko ng shoot</a>
+    </div>
+  </div>
+  <p class="trust">Lampas sa covered areas: may dagdag na transport fee. 10% off ang ShootDay kapag may monthly package.</p>
+</div></section>
+
+<section><div class="wrap split">
+  <div class="card"><h3>Para sa'yo 'to kung…</h3><ul class="check"><li>Nag-a-ads ka na o handa nang mag-ads</li><li>May product o service na may demand</li><li>Gusto mong may team na hahawak ng marketing</li></ul></div>
+  <div class="card"><h3>Hindi 'to para sa'yo kung…</h3><ul class="check"><li>Naghahanap ka ng course o trabaho</li><li>Gusto mo ng guaranteed na benta overnight</li><li>Wala kang budget pang-ads ngayon</li></ul></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>Kasama na ba ang ad spend?</summary><p>Hindi. Hiwalay ang ad spend at diretso sa Meta account mo. Sasabihin namin kung magkano ang suggested na budget para sa business mo.</p></details>
+  <details><summary>Guaranteed ba ang benta?</summary><p>Walang tapat na agency ang makaka-guarantee ng benta. Ang gagawin namin: tamang structure, maraming creatives na mate-test, at report every 2 weeks para makita mo kung alin ang panalo.</p></details>
+  <details><summary>Bakit "per page" ang AdLock?</summary><p>Bawat FB page ay may sariling audience, creatives at campaigns, kaya hiwalay ang management.</p></details>
+  <details><summary>AI ba ang creatives?</summary><p>Pwede. Gagamitin namin ang raw footage mo, AI, o on-site shoot (ShootDay). Ikaw ang mag-a-approve ng script bago gawin.</p></details>
+  <details><summary>Gaano katagal bago makita ang creatives?</summary><p>3 hanggang 7 araw pagkatapos ma-approve ang script.</p></details>
+  <details><summary>May lock-in ba?</summary><p>Ang Inquiry Machine, Full System at Sales Machine ay 3-month minimum para may sapat na data sa testing. Ang iba ay monthly.</p></details>
+  <details><summary>Paano ang bayad?</summary><p>I-message lang kami at ipapaliwanag namin ang payment options para sa package na pipiliin mo.</p></details>
+</div></section>
+
+<section class="center"><div class="wrap">
+  <h2>Message AdGenius <span class="hl">now</span></h2>
+  <p class="lead">Sabihin mo lang kung anong business mo at kung nag-a-ads ka na. Ire-recommend namin ang tamang package.</p>
+  <a class="btn cta" href="#">I-message kami + anong business mo</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  © <span id="yr"></span> AdGenius Marketing Agency · <a href="privacy.html">Privacy</a><br>
+  This site is not part of Facebook or Meta Platforms, Inc.
+</div></footer>
+
+<div class="sticky" id="sticky"><a class="btn cta sm" href="#">I-message kami ngayon</a></div>
+
+<script>
+const CTA = {type:'messenger', page:'dell.basalan', wa:'63XXXXXXXXXX', form:'', msg:'Hi! Interested ako sa ads package.'};
+const qs = new URLSearchParams(location.search);
+const V = {
+  owner:'Owner ka na, ikaw pa rin lahat? Kami na ang ads team mo.',
+  team:'Isang team, buong sistema: ads, creatives, page, chat.'
+};
+if (V[qs.get('v')]) document.getElementById('headline').textContent = V[qs.get('v')];
+const ref = ['utm_campaign','utm_content','v'].map(k=>qs.get(k)).filter(Boolean).join('_').replace(/[^\w-]/g,'').slice(0,60);
+function ctaUrl(){
+  if(CTA.type==='messenger') return CTA.page==='PAGE_USERNAME' ? null : 'https://m.me/'+CTA.page+(ref?'?ref='+encodeURIComponent(ref):'');
+  if(CTA.type==='whatsapp') return /X/.test(CTA.wa) ? null : 'https://wa.me/'+CTA.wa+'?text='+encodeURIComponent(CTA.msg);
+  return CTA.form || null;
+}
+const dest = ctaUrl();
+document.querySelectorAll('.cta').forEach(a=>{
+  if(!dest){ a.href='#'; a.classList.add('unset'); return; }
+  a.href=dest;
+  a.addEventListener('click',e=>{
+    if(!window.fbq) return;
+    e.preventDefault(); fbq('track','Contact');
+    setTimeout(()=>{ location.href=dest; },250);
+  });
+});
+const hero=document.querySelector('.hero'), sticky=document.getElementById('sticky');
+new IntersectionObserver(([e])=>sticky.classList.toggle('show',!e.isIntersecting)).observe(hero);
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
